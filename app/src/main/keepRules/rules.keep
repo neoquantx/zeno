@@ -1,0 +1,5 @@
+# Keep rules for R8 release optimization (AGP merges files from src/main/keepRules).
+
+# ONNX Runtime JNI calls Java classes/methods reflectively from native code.
+-keep class ai.onnxruntime.** { *; }
+-dontwarn ai.onnxruntime.**
