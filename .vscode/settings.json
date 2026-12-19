@@ -1,0 +1,29 @@
+{
+  "files.watcherExclude": {
+    "**/.gradle/**": true,
+    "**/.gradle-home/**": true,
+    "**/.kotlin/**": true,
+    "**/.uv-cache/**": true,
+    "**/build/**": true,
+    "**/tools/wakeword_work/**": true
+  },
+  "search.exclude": {
+    "**/.gradle/**": true,
+    "**/.gradle-home/**": true,
+    "**/.kotlin/**": true,
+    "**/.uv-cache/**": true,
+    "**/build/**": true,
+    "**/tools/wakeword_work/**": true
+  },
+  "java.import.exclusions": [
+    "**/node_modules/**",
+    "**/.metadata/**",
+    "**/archetype-resources/**",
+    "**/META-INF/maven/**",
+    "**/.gradle/**",
+    "**/.gradle-home/**",
+    "**/.kotlin/**",
+    "**/build/**"
+  ],
+  "java.configuration.updateBuildConfiguration": "automatic"
+}
