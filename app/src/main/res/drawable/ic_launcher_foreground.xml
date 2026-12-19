@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer reactor ring: three 90° segments -->
+    <path
+        android:pathData="M34.2,34.2 A28,28 0 0 1 73.8,34.2 M81.05,46.75 A28,28 0 0 1 61.25,81.05 M46.75,81.05 A28,28 0 0 1 26.95,46.75"
+        android:strokeWidth="3"
+        android:strokeColor="#FF00E5FF"
+        android:strokeLineCap="butt" />
+    <!-- Inner thin ring -->
+    <path
+        android:pathData="M34,54 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0"
+        android:strokeWidth="1.2"
+        android:strokeColor="#9900E5FF" />
+    <!-- Core disc with a Z cut out -->
+    <path
+        android:fillColor="#FFB8F6FF"
+        android:fillType="evenOdd"
+        android:pathData="M42,54 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 Z M48,48.5 L60,48.5 L60,50.6 L51.6,57.4 L60,57.4 L60,59.5 L48,59.5 L48,57.4 L56.4,50.6 L48,50.6 Z" />
+</vector>

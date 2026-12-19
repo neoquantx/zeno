@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Zeno</string>
+    <string name="control_service_label">Zeno phone control</string>
+    <string name="control_service_description">Lets you control any app with your voice: say \"tap Wi-Fi\", \"type hello\", \"scroll down\", \"go back\" or \"read the screen\".\n\nZeno only looks at the screen when you give it a command. What it sees stays on this phone, is never stored and is never sent anywhere. It never reads or types passwords, and it always tells you exactly what will happen and waits for your \"yes\" before anything that sends, posts, pays, installs or deletes.</string>
+</resources>
